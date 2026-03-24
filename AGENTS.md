@@ -6,10 +6,10 @@ This file documents conventions and commands for agentic coding agents operating
 
 ## Project Overview
 
-**Stack:** React 19 + TypeScript 5.9 + Vite 8  
+**Stack:** React 19 + TypeScript 5.9 + Vite 8 + Tailwind CSS v4  
 **Entry point:** `src/main.tsx`  
 **Root component:** `src/App.tsx`  
-**Styling:** Plain CSS files co-located with components (`App.css`, `src/index.css`)  
+**Styling:** Tailwind CSS v4 (via `@tailwindcss/vite`) + plain CSS files co-located with components (`App.css`, `src/index.css`)  
 **Design tokens:** `design_system.json` (Raven Beauty Ritual design system — see below)  
 **Data:** `src/data.json` for static data used by components  
 
@@ -156,13 +156,28 @@ export default Card
 - Follow Rules of Hooks strictly — `eslint-plugin-react-hooks` is enforced.
 - Prefer derived state over `useEffect` + `useState` chains where possible.
 
-### CSS
+### CSS & Tailwind
 
 - Global variables and resets live in `src/index.css` using `:root` custom properties.
+- `src/index.css` starts with `@import "tailwindcss"` and an `@theme` block that registers all design tokens as Tailwind theme variables — **do not remove either**.
 - Component-scoped styles use a co-located `.css` file (plain CSS, not CSS Modules currently).
+- Standalone CSS files that use `@apply` must start with `@reference "tailwindcss"` (required by Tailwind v4 for files that don't directly import Tailwind).
 - CSS custom properties follow kebab-case: `--brand-primary`, `--text-secondary`.
+- Prefer Tailwind utility classes in JSX over writing new CSS rules. Fall back to plain CSS only for values that must be dynamic at runtime (e.g., colors from JS data).
 - Avoid inline styles except for truly dynamic values (e.g., colors from data).
-- Responsive breakpoints use `max-width: 1024px` as the primary mobile breakpoint (see `index.css`).
+- Responsive breakpoints use `max-width: 1024px` as the primary mobile breakpoint — available as the `mobile:` Tailwind variant (see `index.css` `@theme`).
+
+#### Available Tailwind utility classes (mapped from design tokens)
+
+| Category | Example classes |
+|---|---|
+| Background | `bg-brand-primary`, `bg-brand-primary-dark`, `bg-brand-accent`, `bg-brand-soft`, `bg-bg`, `bg-surface`, `bg-panel`, `bg-muted` |
+| Text color | `text-text`, `text-muted-text`, `text-placeholder`, `text-brand-primary`, `text-brand-accent`, `text-brand-soft` |
+| Border color | `border-border`, `border-brand-primary`, `border-muted` |
+| Status colors | `bg-success`, `bg-warning`, `bg-danger`, `bg-info` / `text-success`, `text-warning`, `text-danger`, `text-info` |
+| Font family | `font-heading` (Playfair Display), `font-body` (Source Sans 3), `font-mono` (JetBrains Mono) |
+| Font size | `text-h1` (48px), `text-h2` (32px), `text-h3` (22px), `text-body` (16px), `text-small` (13px), `text-caption` (12px) |
+| Responsive | `mobile:` variant prefix — maps to `max-width: 1024px` |
 
 ### Error Handling
 

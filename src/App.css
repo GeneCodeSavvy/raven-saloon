@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080708;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.app-shell > * {
+  width: 100%;
+  max-width: 1280px;
+}
+
+@media (max-width: 1024px) {
+  .app-shell {
+    padding: 0;
+  }
+}

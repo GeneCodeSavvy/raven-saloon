@@ -1,5 +1,5 @@
-import HeroImage from "./HeroImage"
-import HeroText from "./HeroText"
+import HeroImage from "@/components/Hero/HeroImage"
+import HeroText from "@/components/Hero/HeroText"
 
 function Hero() {
     return (

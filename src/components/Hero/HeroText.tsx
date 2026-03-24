@@ -1,4 +1,4 @@
-import PrimaryButton from "../PrimaryButton"
+import PrimaryButton from "@/components/PrimaryButton"
 
 function HeroText() {
     return (

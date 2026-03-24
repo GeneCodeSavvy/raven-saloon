@@ -1,4 +1,4 @@
-import Noise from './Noise'
+import Noise from '@/components/Noise'
 
 interface PrimaryButtonProps {
   label: string

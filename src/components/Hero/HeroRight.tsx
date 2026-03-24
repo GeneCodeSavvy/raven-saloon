@@ -1,6 +1,6 @@
 import PrimaryButton from "@/components/PrimaryButton"
 
-function HeroText() {
+function HeroRight() {
     return (
         <div className="bg-brand-support sm:w-3/5 text-center m-0! not-sm:pt-10 not-sm:p-10 sm:justify-center sm:flex flex-col">
             <h1 className="">Beauty is a ritual, not a routine.</h1>
@@ -13,4 +13,4 @@ function HeroText() {
     )
 }
 
-export default HeroText
+export default HeroRight

@@ -52,6 +52,22 @@
 
     /* ── Breakpoints ────────────────────────────────────── */
     --breakpoint-mobile: 1024px;
+
+    /* ── Button tokens ──────────────────────────────────── */
+    --color-button-bg: #B8935A;
+    --color-button-inner-bg: #A67C52;
+
+    /* Resting inner shadow: top highlight bevel + strong bottom recess */
+    --shadow-button-inner:
+        0 1px 0 rgba(255,255,255,0.25) inset,
+        0 -3px 8px rgba(0,0,0,0.22) inset,
+        0 2px 4px rgba(0,0,0,0.18);
+
+    /* Pressed inner shadow: collapses lift, deepens recess */
+    --shadow-button-inner-click:
+        0 1px 0 rgba(255,255,255,0.10) inset,
+        0 -1px 4px rgba(0,0,0,0.15) inset,
+        0 0px 1px rgba(0,0,0,0.10);
 }
 
 /* ─────────────────────────────────────────────────────────

@@ -3,7 +3,7 @@ import HeroText from "./HeroText"
 
 function Hero() {
     return (
-        <div className="sm:flex bg-brand-accent mix-blend-multiply">
+        <div className="sm:flex sm:h-120 overflow-hidden">
             <HeroImage />
             <HeroText />
         </div>

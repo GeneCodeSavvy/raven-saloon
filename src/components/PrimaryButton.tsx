@@ -27,7 +27,7 @@ export default function PrimaryButton({ label, onClick }: PrimaryButtonProps) {
           opacity={0.3}
           blur={0.8}
         />
-        <span className="font-bold text-brand-accent block z-30 text-[18px] transition-transform duration-100">
+        <span className="font-bold text-brand-primary block z-30 text-[18px] transition-transform duration-100">
           {label}
         </span>
       </div>

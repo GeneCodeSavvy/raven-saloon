@@ -1,8 +1,15 @@
+import PrimaryButton from "../PrimaryButton"
+
 function HeroText() {
     return (
-        <div className="bg-brand-support p-5">
-            <h1>Beauty is a ritual, not a routine</h1>
-        </div>
+        <div className="bg-brand-support sm:w-3/5 text-center m-0! not-sm:pt-10 not-sm:px-10 sm:pt-10">
+            <h1 className="">Beauty is a ritual, not a routine.</h1>
+            <h3>We offer Hair and Skin related services</h3>
+            <div className="sm:flex sm:gap-5 py-10 px-5 sm:justify-center">
+                <PrimaryButton label="Book Appointment" onClick={() => console.log("Hello")} />
+                <PrimaryButton label="Explore Services" onClick={() => console.log("Hello")} />
+            </div>
+        </div >
     )
 }
 

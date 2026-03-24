@@ -1,23 +1,18 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: #080708;
-}
-
+/* ── App shell — full-bleed dark canvas ─────────────────── */
 .app-shell {
   min-height: 100vh;
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
   display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 32px 16px;
+  flex-direction: column;
+  align-items: stretch;
 }
 
+/* ── Content container ──────────────────────────────────── */
 .app-shell > * {
   width: 100%;
-  max-width: 1280px;
 }
 
 @media (max-width: 1024px) {

@@ -2,8 +2,8 @@ import heroImage from "../../assets/hero-piece.png"
 
 function HeroImage() {
     return (
-        <div className="w-2xl">
-            <img src={heroImage} alt="logo" className='w-2xl'></img>
+        <div className="sm:w-1/2 sm:h-1/2">
+            <img src={heroImage} alt="logo" ></img>
         </div>
     )
 }

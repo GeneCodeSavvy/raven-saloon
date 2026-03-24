@@ -1,6 +1,6 @@
 @reference "tailwindcss";
 
-/* ── App shell — full-bleed dark canvas ─────────────────── */
+/* ── App shell — full-bleed light canvas ────────────────── */
 /* Equivalent Tailwind classes: min-h-screen w-full bg-bg
    text-text font-body flex flex-col items-stretch          */
 .app-shell {

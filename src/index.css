@@ -5,45 +5,49 @@
    as Tailwind theme variables so utility classes resolve to
    the same values as the CSS custom properties below.
 
+   Raven Beauty Ritual — v2 "Apothecary & Earth" (light mode)
+
    Usage examples:
-     bg-brand-primary      → background: #7B2540
-     text-accent           → color: #C9A76C
-     font-heading          → font-family: Playfair Display …
-     text-h1               → font-size: 48px
+     bg-brand-primary      → background: #1A1818  (Obsidian)
+     bg-brand-accent       → background: #7A2021  (Oxblood)
+     bg-brand-support      → background: #A67C52  (Antique Bronze)
+     text-text             → color: #1A1818
+     font-heading          → font-family: Cormorant Garamond …
+     text-h1               → font-size: 56px
 ───────────────────────────────────────────────────────── */
 @theme {
     /* ── Colors ─────────────────────────────────────────── */
-    --color-brand-primary: #7B2540;
-    --color-brand-primary-dark: #4D1728;
-    --color-brand-accent: #C9A76C;
-    --color-brand-soft: #F2D6DA;
+    --color-brand-primary: #1A1818;
+    --color-brand-accent: #7A2021;
+    --color-brand-support: #A67C52;
 
-    --color-bg: #0F0F10;
-    --color-surface: #141213;
-    --color-panel: #1B1B1C;
-    --color-muted: #2E2E2E;
-    --color-border: #2A2A2B;
+    --color-bg: #FAF9F6;
+    --color-surface: #F2EFEA;
+    --color-panel: #EAE5DE;
+    --color-muted: #D6D0C4;
+    --color-border: #D1CCC2;
 
-    --color-text: #EFEFF0;
-    --color-muted-text: #BFBFC1;
-    --color-placeholder: #8D8D90;
+    --color-text: #1A1818;
+    --color-muted-text: #5C5450;
+    --color-placeholder: #8F8880;
 
-    --color-success: #8EBF6E;
-    --color-warning: #E3A23A;
-    --color-danger: #C44545;
-    --color-info: #9AB6A8;
+    --color-success: #5C7A4D;
+    --color-warning: #B8863A;
+    --color-danger: #9E3636;
+    --color-info: #6B665E;
 
     /* ── Font families ──────────────────────────────────── */
-    --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
-    --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-brand: 'Cinzel Decorative', 'Cormorant Garamond', serif;
+    --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;
 
     /* ── Font sizes (design token scale) ───────────────── */
-    --text-h1: 48px;
-    --text-h2: 32px;
-    --text-h3: 22px;
+    --text-h1: 56px;
+    --text-h2: 40px;
+    --text-h3: 28px;
     --text-body: 16px;
-    --text-small: 13px;
+    --text-small: 14px;
     --text-caption: 12px;
 
     /* ── Breakpoints ────────────────────────────────────── */
@@ -56,74 +60,75 @@
 ───────────────────────────────────────────────────────── */
 :root {
     /* ── Color tokens ─────────────────────────────────────── */
-    --brand-primary: #7B2540;
-    --brand-primary-dark: #4D1728;
-    --brand-accent: #C9A76C;
-    --brand-soft: #F2D6DA;
+    --brand-primary: #1A1818;
+    --brand-accent: #7A2021;
+    --brand-support: #A67C52;
 
-    --bg: #0F0F10;
-    --surface: #141213;
-    --panel: #1B1B1C;
-    --muted: #2E2E2E;
-    --border: #2A2A2B;
+    --bg: #FAF9F6;
+    --surface: #F2EFEA;
+    --panel: #EAE5DE;
+    --muted: #D6D0C4;
+    --border: #D1CCC2;
 
-    --text: #EFEFF0;
-    --muted-text: #BFBFC1;
-    --placeholder: #8D8D90;
+    --text: #1A1818;
+    --muted-text: #5C5450;
+    --placeholder: #8F8880;
 
-    --shadow-light: rgba(11, 11, 12, 0.35);
-    --shadow-heavy: rgba(11, 11, 12, 0.6);
+    --shadow-light: rgba(26, 24, 24, 0.04);
+    --shadow-medium: rgba(26, 24, 24, 0.08);
+    --shadow-heavy: rgba(26, 24, 24, 0.12);
 
-    --success: #8EBF6E;
-    --warning: #E3A23A;
-    --danger: #C44545;
-    --info: #9AB6A8;
+    --success: #5C7A4D;
+    --warning: #B8863A;
+    --danger: #9E3636;
+    --info: #6B665E;
 
     /* ── Typography tokens ────────────────────────────────── */
-    --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
-    --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-brand: 'Cinzel Decorative', 'Cormorant Garamond', serif;
+    --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;
 
-    --h1-size: 48px;
-    --h1-weight: 700;
-    --h1-line-height: 1.08;
+    --h1-size: 56px;
+    --h1-weight: 500;
+    --h1-line-height: 1.05;
     --h1-letter-spacing: -0.02em;
 
-    --h2-size: 32px;
-    --h2-weight: 600;
-    --h2-line-height: 1.12;
+    --h2-size: 40px;
+    --h2-weight: 500;
+    --h2-line-height: 1.1;
     --h2-letter-spacing: -0.01em;
 
-    --h3-size: 22px;
+    --h3-size: 28px;
     --h3-weight: 600;
     --h3-line-height: 1.2;
     --h3-letter-spacing: 0em;
 
     --body-size: 16px;
     --body-weight: 400;
-    --body-line-height: 1.6;
-    --body-letter-spacing: 0.01em;
+    --body-line-height: 1.65;
+    --body-letter-spacing: 0.02em;
 
-    --small-size: 13px;
+    --small-size: 14px;
     --small-weight: 400;
-    --small-line-height: 1.45;
-    --small-letter-spacing: 0.02em;
+    --small-line-height: 1.5;
+    --small-letter-spacing: 0.03em;
 
     --caption-size: 12px;
     --caption-weight: 300;
     --caption-line-height: 1.4;
-    --caption-letter-spacing: 0.03em;
+    --caption-letter-spacing: 0.05em;
 
     /* ── Focus ring ───────────────────────────────────────── */
-    --focus-ring: 0 0 0 3px rgba(201, 167, 108, 0.5);
+    --focus-ring: 0 0 0 3px rgba(166, 124, 82, 0.35);
 
     /* ── Shadow ───────────────────────────────────────────── */
     --shadow:
-        var(--shadow-light) 0 10px 15px -3px,
+        var(--shadow-medium) 0 10px 15px -3px,
         var(--shadow-heavy) 0 4px 6px -2px;
 
     /* ── Base styles ──────────────────────────────────────── */
-    color-scheme: dark;
+    color-scheme: light;
     font-family: var(--font-body);
     font-size: var(--body-size);
     font-weight: var(--body-weight);
@@ -138,14 +143,15 @@
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* ── Mobile scale factor (0.9×) ─────────────────────────── */
+/* ── Mobile scale factor (0.85×) ────────────────────────── */
 @media (max-width: 1024px) {
     :root {
-        --h1-size: 43px;
-        --h2-size: 29px;
-        --h3-size: 20px;
+        --h1-size: 48px;
+        --h2-size: 34px;
+        --h3-size: 24px;
         --body-size: 16px;
         --small-size: 12px;
+        --caption-size: 10px;
     }
 }
 
@@ -230,13 +236,13 @@ small,
 
 /* ── Links ──────────────────────────────────────────────── */
 a {
-    color: var(--brand-primary);
+    color: var(--brand-accent);
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 a:hover {
-    color: var(--brand-accent);
+    color: var(--brand-support);
 }
 
 a:focus-visible {
